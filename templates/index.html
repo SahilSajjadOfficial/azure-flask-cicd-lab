@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Welcome to the Cloud Bookstore</h2>
+{% for book in books %}
+<div class="book">
+  <a href="/books/{{ book.id }}"><strong>{{ book.title }}</strong></a><br>
+  {{ book.author }}
+</div>
+{% endfor %}
+{% endblock %}
