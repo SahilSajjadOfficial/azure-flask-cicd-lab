@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 <h2>Welcome to the Cloud Bookstore</h2>
+<p>New arrivals every week. This page was updated by an automatic CI/CD redeploy.</p>
 {% for book in books %}
 <div class="book">
   <a href="/books/{{ book.id }}"><strong>{{ book.title }}</strong></a><br>
